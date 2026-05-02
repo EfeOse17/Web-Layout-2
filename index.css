@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#business-nav{
+    background-color: rgb(74, 74, 241);
+}
+#business-nav ul{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 70px;
+    padding: 20px;
+}
+#business-nav li{
+    list-style-type: none;
+    font-size: 20px;
+}
+#business-nav a{
+    color: black;
+    text-decoration: none;
+}
+#business-nav a:hover{
+    background-color: rgb(156, 156, 255);
+    align-items: center;
+    padding: 20px;
+    color: whitesmoke;
+    transition: all 0.5s ease;
+}
+header{
+    padding: 120px;
+    background-color: rgb(12, 12, 130);
+    text-align: center;
+    flex-wrap: wrap;
+    transition: all 1.5s ease;
+}
+.button1{
+    margin-top: 20px;
+    width: 150px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.button1:hover{
+    border-radius: 40pt;
+    transition: all 0.5s ease-out;
+    width: 180px;
+}
+#about{
+    padding: 100px;
+}
+.solutions{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 200px;
+}
+.solution1, .solution2, .solution3{
+    font-size: 30pt;
+    color: rgb(16, 16, 143);
+    font-weight: bold;
+    font-family: serif;
+}
+#services{
+    padding: 120px;
+    background-color:rgb(12, 12, 130);
+}
+input[type="button"]{
+    margin-top: 20px;
+    width: 150px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+input[type="button"]:hover{
+    border-radius: 40pt;
+    transition: all 0.5s ease-out;
+    width: 180px;
+}
